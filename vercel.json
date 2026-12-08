@@ -1,0 +1,46 @@
+
+{
+  "company": {
+    "name": "Moksha Cooling Solutions",
+    "tagline": "Smart Cooling, Better Living",
+    "phone": "7411262831",
+    "email": "info@mokshacooling.com",
+    "location": "Karnataka, India"
+  },
+  "services": [
+    {
+      "id": 1,
+      "name": "AC Installation",
+      "description": "Professional air conditioner installation",
+      "price": "Starting from ₹999"
+    },
+    {
+      "id": 2,
+      "name": "AC Repair",
+      "description": "Fast and reliable AC repair service",
+      "price": "Starting from ₹499"
+    },
+    {
+      "id": 3,
+      "name": "AC Gas Filling",
+      "description": "AC gas checking and refilling",
+      "price": "Starting from ₹1499"
+    },
+    {
+      "id": 4,
+      "name": "AC Maintenance",
+      "description": "Complete AC cleaning and servicing",
+      "price": "Starting from ₹599"
+    }
+  ],
+  "workingHours": {
+    "mondayToSaturday": "9:00 AM - 7:00 PM",
+    "sunday": "10:00 AM - 2:00 PM"
+  },
+  "features": [
+    "Experienced Technicians",
+    "Quick Service",
+    "Affordable Pricing",
+    "Customer Support"
+  ]
+}
